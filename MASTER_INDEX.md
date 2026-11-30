@@ -1,3 +1,9 @@
+## 2026-11-30
+
+### Indonesian local history · urban violence · land-use change · industrial safety · BLOON INVESTIGATION
+
+- [KOSAMBI: Jejak Kerusuhan, Pembunuhan, Perebutan Lahan, dan Tragedi Industri](investigations/2026-11-30-kosambi-jejak-kerusuhan-pembunuhan-perebutan-lahan-dan-tragedi-industri.md)  
+  Mengarsipkan artikel tentang peristiwa yang diberitakan di Kecamatan Kosambi, Kabupaten Tangerang; Kelurahan Duri Kosambi, Jakarta Barat; serta satu kasus terpisah di Pasar Kosambi, Bandung. Mencakup kesaksian mengenai perebutan pengaruh di kawasan pergudangan, catatan kerusuhan Mei 1998 yang belum menunjuk lokasi mikro secara pasti, kerusuhan Duri Kosambi 2010, bentrokan relokasi Dadap 2016, penggerebekan narkotika 2016, tragedi pabrik kembang api 2017, konflik kelompok di Duri Kosambi 2020, pembunuhan anak di Rawa Burung 2025, dan pembunuhan pengemudi ojol di Dadap 2026. Menegaskan bahwa peristiwa-peristiwa itu tidak otomatis saling terhubung; kesaksian, keterangan aparat, dan hasil pengadilan dipisahkan. WordPress diambil dan ditinjau pada 2026-11-30; Blogger hanya diberikan sebagai URL dashboard, bukan permalink publik, sehingga isi Blogger belum diperiksa. Ringkasan editorial, bukan transkripsi verbatim atau verifikasi independen atas semua perkara.
 ## 2026-11-28
 
 ### Indonesian criminal case · Kaliurang · Digital media literacy · BLOON INVESTIGATION
