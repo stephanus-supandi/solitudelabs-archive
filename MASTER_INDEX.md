@@ -1,3 +1,10 @@
+## 2026-12-11
+
+### Catholic Church · Sanbarto · Pastoral service · Church authority · BLOON Investigation
+
+- [Gereja Katolik Sanbarto: Antara Pelayanan, Kewenangan, dan Urusan Kursi](investigations/2026-12-11-gkp-sanbarto-pelayanan-kewenangan-dan-urusan-kursi.md)  
+  **DRAFT — belum dipublikasikan.** Refleksi berdasarkan pengalaman pribadi penulis mengikuti misa di GKP Sanbarto dan interaksi terkait tempat duduk. Membedakan aturan resmi gereja, tugas petugas, pelayanan sukarela, inisiatif pribadi, dan kebiasaan lokal; menjelaskan perbedaan formasi imam dan bruder. Tidak mengidentifikasi orang yang hadir, tidak menetapkan jabatan atau motif, dan tidak menganggap interaksi tersebut sebagai kebijakan resmi paroki. Rujukan umum: Kitab Hukum Kanonik Kanon 234–253 dan 641–661; perlu pemeriksaan sumber resmi sebelum publikasi.
+
 ## 2026-11-30
 
 ### Indonesian local history · urban violence · land-use change · industrial safety · BLOON INVESTIGATION
